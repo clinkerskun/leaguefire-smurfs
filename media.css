@@ -1,0 +1,20 @@
+@media screen and (max-width: 850px) {
+  .logo {
+    display: none;
+  }
+
+  .navbar {
+    justify-content: center;
+  }
+
+  .navbar ul li {
+    text-align: center;
+    margin-right: 0;
+  }
+}
+
+@media screen and (max-width: 675px) {
+  .navbar ul li {
+    font-size: 15px;
+  }
+}
